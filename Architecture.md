@@ -2,6 +2,11 @@
 
 The documentation task reads a few sources, asks for a comparison and writes a report. I tried LangGraph and CrewAI in [controlled runs](https://github.com/NavidBroumandfar/agent-terrarium/blob/main/org-memory/notes/lesson-frameworks.md). For this sequence, a Python loop and a configuration file let me follow every step. I would revisit that choice if independent roles needed to work in parallel and resume from a shared checkpoint.
 
+<picture>
+  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NavidBroumandfar/agent-terrarium/cfafcb03ec948d7c90ace3ae1fb397b4e8da84cb/docs/visuals/workflow-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/NavidBroumandfar/agent-terrarium/cfafcb03ec948d7c90ace3ae1fb397b4e8da84cb/docs/visuals/workflow.svg" alt="The runner records what happened. An external action requires a separate approval check.">
+</picture>
+
 ## What happens during a run
 
 | Stage | Design decision | Where to inspect it |
